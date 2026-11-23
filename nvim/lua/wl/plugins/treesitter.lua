@@ -13,6 +13,8 @@ return {
         'cpp',
         'python',
         'rust',
+        'markdown',
+        'markdown_inline',
       })
 
       vim.api.nvim_create_autocmd('FileType', {
