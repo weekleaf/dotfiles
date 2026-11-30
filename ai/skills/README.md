@@ -28,3 +28,11 @@
 - Changes:
   - Changed the invocation method.
   - Changed the save location.
+
+### andrej-karpathy-skills
+
+- Upstream: https://github.com/multica-ai/andrej-karpathy-skills
+- Commit: [8462496](https://github.com/multica-ai/andrej-karpathy-skills/commit/8462496b34419f20b32778610571ac723e91f94c)
+- Based on: Multica's coding guidelines inspired by Andrej Karpathy's observations on common LLM coding mistakes.
+- Changes:
+  - Adapted `CLAUDE.md` to the portable `SKILL.md` format by adding `name` and `description` frontmatter and updating the title.
