@@ -29,7 +29,7 @@ return {
     dependencies = { 'nvim-treesitter/nvim-treesitter' },
     event = { "BufReadPost", "BufNewFile" },
     opts = {
-      max_line = 5,
+      max_lines = 5,
       trim_scope= 'outer',
       mode = 'cursor',
     },
