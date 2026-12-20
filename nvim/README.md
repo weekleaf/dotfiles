@@ -52,14 +52,6 @@
 | `y` | tree | Copy file or directory name to the system clipboard |
 | `Y` | tree | Copy full path to the system clipboard |
 
-### Snacks Dashboard
-
-| Key | Mode | Action |
-| --- | --- | --- |
-| `f` | dashboard | Find file with Telescope |
-| `g` | dashboard | Find text with Telescope live grep |
-| `q` | dashboard | Quit Neovim |
-
 ### Snacks Scope
 
 | Key | Mode | Action |
