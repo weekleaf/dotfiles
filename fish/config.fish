@@ -12,7 +12,7 @@ function fish_prompt
     set -l status_color (set_color $fish_color_status)
     set -l statusb_color (set_color --bold $fish_color_status)
 
-    set -l cwd (prompt_pwd -D 1)
+    set -l cwd (prompt_pwd -d 0)
     set -l vcs (fish_vcs_prompt)
     set -l symbol '›'
  
