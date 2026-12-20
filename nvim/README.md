@@ -46,7 +46,7 @@
 | Key | Mode | Action |
 | --- | --- | --- |
 | `<C-e>` | n | Reveal / toggle file tree |
-| `o` | tree | Open file |
+| `<CR>` | tree | Open file or toggle directory |
 | `<C-e>` | tree | Close window |
 | `c` | tree | Mark file or directory to copy with `p` |
 | `y` | tree | Copy file or directory name to the system clipboard |

@@ -15,7 +15,6 @@ return {
       window = {
         mappings = {
           ['<C-e>'] = 'close_window',
-          ['o'] = 'open',
 
           ['c'] = 'copy_to_clipboard',
           ['y'] = function(state)
