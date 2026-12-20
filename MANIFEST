@@ -1,0 +1,17 @@
+# source|operation|destination directory relative to $HOME (empty means $HOME)
+
+.tmux.conf|symlink|
+nvim|symlink|.config
+ghostty|symlink|.config
+fish/config.fish|symlink|.config
+
+AGENTS.md|symlink|.codex
+CLAUDE.md|symlink|.claude
+skills/grilling|symlink|.claude
+skills/grilling|symlink|.agents
+skills/handoff|symlink|.claude
+skills/handoff|symlink|.agents
+skills/ub-mode|symlink|.claude
+skills/ub-mode|symlink|.agents
+skills/andrej-karpathy-skills|symlink|.claude
+skills/andrej-karpathy-skills|symlink|.agents
