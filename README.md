@@ -6,7 +6,7 @@ Personal configuration for Linux and macOS.
 
 - Dotfiles that live directly in `$HOME` are stored flat at the repository root, such as `.tmux.conf`.
 - Configuration directories for `~/.config` are stored at the root under the same name, such as `nvim/`, `ghostty/`, and `fish/`.
-- `AGENTS.md` is shared agent instructions; `CLAUDE.md` is a repository symlink to it. Shared skills live in `skills/`.
+- `AGENTS.md` is shared agent instructions; `CLAUDE.md` and `GEMINI.md` are repository symlinks to it. Shared skills live in `skills/`.
 - `karabiner.json` is kept as a reference copy and is not managed by the deploy script.
 
 ## Deploy
